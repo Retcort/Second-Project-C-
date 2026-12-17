@@ -1,0 +1,7 @@
+C:\Users\Игорь\Desktop\С#\TCPClient\TCPClient\bin\Debug\TCPClient.exe.config
+C:\Users\Игорь\Desktop\С#\TCPClient\TCPClient\bin\Debug\TCPClient.exe
+C:\Users\Игорь\Desktop\С#\TCPClient\TCPClient\bin\Debug\TCPClient.pdb
+C:\Users\Игорь\Desktop\С#\TCPClient\TCPClient\obj\Debug\TCPClient.csproj.AssemblyReference.cache
+C:\Users\Игорь\Desktop\С#\TCPClient\TCPClient\obj\Debug\TCPClient.csproj.CoreCompileInputs.cache
+C:\Users\Игорь\Desktop\С#\TCPClient\TCPClient\obj\Debug\TCPClient.exe
+C:\Users\Игорь\Desktop\С#\TCPClient\TCPClient\obj\Debug\TCPClient.pdb

@@ -1,0 +1,7 @@
+C:\Users\Игорь\Desktop\С#\TCPServer\TCPServer\obj\Debug\TCPServer.csproj.AssemblyReference.cache
+C:\Users\Игорь\Desktop\С#\TCPServer\TCPServer\obj\Debug\TCPServer.csproj.CoreCompileInputs.cache
+C:\Users\Игорь\Desktop\С#\TCPServer\TCPServer\bin\Debug\TCPServer.exe.config
+C:\Users\Игорь\Desktop\С#\TCPServer\TCPServer\bin\Debug\TCPServer.exe
+C:\Users\Игорь\Desktop\С#\TCPServer\TCPServer\bin\Debug\TCPServer.pdb
+C:\Users\Игорь\Desktop\С#\TCPServer\TCPServer\obj\Debug\TCPServer.exe
+C:\Users\Игорь\Desktop\С#\TCPServer\TCPServer\obj\Debug\TCPServer.pdb
